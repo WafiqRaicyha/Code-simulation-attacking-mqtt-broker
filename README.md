@@ -123,7 +123,6 @@ Client 2 (192.168.43.129)                 Client 1 (192.168.43.128)
 Program_Simulation/
 │
 ├── 📄 README.md                              # Dokumentasi proyek
-├── 📄 BAB 3 Metodologi Penelitian.docx       # Dokumen metodologi penelitian
 │
 ├── 📂 Client 1 - Server - Broker Monitoring/
 │   └── 📄 broker_monitor.py                  # Script monitoring CPU, Memory, Network broker
